@@ -1,0 +1,95 @@
+.container {
+  width: 1020px;
+  margin: 0 auto;
+  padding: 10px;
+}
+ 
+.header {
+  height: 50px;
+  width: 1000;
+  background: lightblue;
+  display: flex;
+  align-items: center;
+  color: white;
+  margin-bottom: 5px;
+}
+ 
+.row-top {
+ display: flex;
+ gap: 5px;
+ margin-bottom: 5px;
+}
+ 
+.main-content {
+ background-color: lightgreen;
+ flex: 2;
+ height: 100px;
+ color: white;
+}
+ 
+.sidebar {
+ background-color: #ff8be6;
+ flex: 1; 
+ height: 100px;
+ color: white;
+}
+ 
+.row-middle {
+ display: flex;
+ gap: 5px; 
+ margin-bottom: 5px;
+}
+ 
+.twin {
+ background-color: #f1abff;
+ flex: 1; 
+ height: 80px;
+ color: white;
+}
+ 
+.footer {
+ background-color: rgb(12, 9, 97);
+ height: 50px;
+ color: white;
+}
+ 
+@media (max-width: 480px) {
+  .container, 
+  .header {
+    width: 100% !important; 
+    box-sizing: border-box; 
+  }
+  
+  .row-top, 
+  .row-middle {
+    flex-direction: column;
+  }
+  
+  .main-content, 
+  .sidebar, 
+  .twin {
+    width: 100%;
+    height: auto; 
+    min-height: 80px; 
+    padding: 15px; 
+    box-sizing: border-box;
+  }
+}
+ 
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+ 
+.container {
+  animation: fadeIn 0.8s ease-in;
+}
+ 
+.main-content, .sidebar, .twin {
+  transition: background-color 0.3s ease;
+}
+ 
+.main-content:hover { background-color: #7cd67c; }
+.sidebar:hover      { background-color: #8e44ad; }
+.twin:hover         { background-color: #e67e22; }
+ 
